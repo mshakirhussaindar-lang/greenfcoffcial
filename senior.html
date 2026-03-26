@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Green FC | Senior Squad — Elite Warriors</title>
+    <meta name="description"
+        content="Green FC Senior Squad — The elite warriors who carry the club's flag. National League contenders built on tactical mastery and winning mentality.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="senior.css">
+   
+</head>
+
+<body>
+
+    <header class="header-premium" id="premiumHeader">
+        <div class="premium-container">
+            <div class="nav-premium">
+                <a href="index.html" class="logo-premium">
+                    <div class="logo-icon-premium"><img src="gfc logo.jpg" alt="Green FC" onerror="this.src='image'">
+                    </div>
+                    <div class="logo-text-premium">GREEN<span>FC</span></div>
+                </a>
+                <div class="hamburger-premium" id="hamburgerPremium">☰</div>
+                <ul class="nav-links" id="navLinksPremium">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#teams" class="active">Teams</a></li>
+                    <li><a href="index.html#fixtures">Fixtures</a></li>
+                    <li><a href="index.html#gallery">Gallery</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-senior">
+        <div class="premium-container">
+            <div class="hero-badge">SENIOR SQUAD · SEASON 2025/26</div>
+            <h1>The Legacy Makers.</h1>
+            <p>National League contenders built on tactical mastery, relentless grit, and the hunger to win every single
+                match.</p>
+        </div>
+    </section>
+
+    <div class="premium-container">
+        <div class="squad-stats">
+            <div class="squad-stat-item">
+                <h3>22</h3>
+                <p>Squad Players</p>
+            </div>
+            <div class="squad-stat-item">
+                <h3>47</h3>
+                <p>Goals This Season</p>
+            </div>
+            <div class="squad-stat-item">
+                <h3>14</h3>
+                <p>Wins</p>
+            </div>
+            <div class="squad-stat-item">
+                <h3>3</h3>
+                <p>Trophies</p>
+            </div>
+            <div class="squad-stat-item">
+                <h3>8</h3>
+                <p>Clean Sheets</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="premium-container coach-section">
+        <h2 class="section-title-premium">Head Coach</h2>
+        <div class="gold-underline"></div>
+        <div class="coach-card">
+            <div class="coach-img"><img src="Foundar.png" alt="Head Coach"
+                    onerror="this.src='https://placehold.co/160x160/046A38/D4AF37?text=Coach'"></div>
+            <div class="coach-info">
+                <div class="coach-title">HEAD COACH · GREEN FC</div>
+                <h3>Naseem Naz</h3>
+                <p>A seasoned tactician with over a decade of experience in competitive football. Coach Khalid has
+                    transformed Green FC's senior squad into a disciplined, high-pressing unit feared across the region.
+                </p>
+                <div class="coach-trophies">
+                    <div class="coach-trophy"><span>3</span><small>Trophies</small></div>
+                    <div class="coach-trophy"><span>10+</span><small>Years</small></div>
+                    <div class="coach-trophy"><span>70%</span><small>Win Rate</small></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="premium-container">
+        <div class="formation-section">
+            <h2 class="section-title-premium">Formation</h2>
+            <div class="gold-underline"></div>
+            <div class="formation-pitch">
+                <div class="pitch-circle"></div>
+                <div class="formation-label">GOALKEEPER</div>
+                <div class="formation-row">
+                    <div class="player-dot" onclick="openPlayerModal(0)">
+                        <div class="dot">1</div>
+                        <div class="dot-name">Abdullah</div>
+                    </div>
+                </div>
+                <div class="formation-label">DEFENDERS</div>
+                <div class="formation-row">
+                    <div class="player-dot" onclick="openPlayerModal(1)">
+                        <div class="dot">2</div>
+                        <div class="dot-name">Shakir</div>
+                    </div>
+                    <div class="player-dot" onclick="openPlayerModal(2)">
+                        <div class="dot">5</div>
+                        <div class="dot-name">Akmal</div>
+                    </div>
+                    <div class="player-dot" onclick="openPlayerModal(4)">
+                        <div class="dot">6</div>
+                        <div class="dot-name">Ansar</div>
+                    </div>
+                </div>
+                <div class="formation-label">MIDFIELDERS</div>
+                <div class="formation-row">
+                    <div class="player-dot" onclick="openPlayerModal(5)">
+                        <div class="dot">8</div>
+                        <div class="dot-name">Hasnain</div>
+                    </div>
+                    <div class="player-dot" onclick="openPlayerModal(6)">
+                        <div class="dot">6</div>
+                        <div class="dot-name">Ajmal</div>
+                    </div>
+                    <div class="player-dot" onclick="openPlayerModal(7)">
+                        <div class="dot">10</div>
+                        <div class="dot-name">Sharafat</div>
+                    </div>
+                </div>
+                <div class="formation-label">FORWARDS</div>
+                <div class="formation-row">
+                    <div class="player-dot" onclick="openPlayerModal(10)">
+                        <div class="dot">7</div>
+                        <div class="dot-name">Yasoob</div>
+                    </div>
+                    <div class="player-dot" onclick="openPlayerModal(12)">
+                        <div class="dot">9</div>
+                        <div class="dot-name">Danish</div>
+                    </div>
+                    <div class="player-dot" onclick="openPlayerModal(14)">
+                        <div class="dot">11</div>
+                        <div class="dot-name">Nadeem</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="premium-container">
+        <h2 class="section-title-premium">Full Squad</h2>
+        <div class="gold-underline"></div>
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All Players</button>
+            <button class="filter-btn" data-filter="goalkeeper">Goalkeeper</button>
+            <button class="filter-btn" data-filter="defender">Defenders</button>
+            <button class="filter-btn" data-filter="midfielder">Midfielders</button>
+            <button class="filter-btn" data-filter="forward">Forwards</button>
+        </div>
+        <div class="players-grid" id="playersGrid"></div>
+    </div>
+
+    <footer>
+        <div class="premium-container">
+            <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+                <div>
+                    <div class="logo-text-premium" style="color:white;">GREEN<span>FC</span></div>
+                    <p>Passion. Excellence. Legacy.</p>
+                </div>
+                <div>
+                    <p>© 2025 Green Football Club</p>
+                    <p><a href="index.html" style="color: #D4AF37; text-decoration: none;">← Back to Home</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="dark-toggle-premium" id="darkModeToggle"><i class="fas fa-moon"></i></div>
+    <a href="https://wa.me/923554411600" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <div id="playerModal" class="modal-premium">
+        <div class="modal-inner">
+            <div class="modal-hero">
+                <div class="modal-hero-img"><img id="modalImg" src="" alt=""></div>
+                <div class="modal-jersey" id="modalJersey">9</div>
+            </div>
+            <div class="modal-body">
+                <h3 id="modalName"></h3>
+                <div class="modal-pos" id="modalPos"></div>
+                <div class="modal-stats-row">
+                    <div class="modal-stat"><span id="mGoals">0</span><small>GOALS</small></div>
+                    <div class="modal-stat"><span id="mAssists">0</span><small>ASSISTS</small></div>
+                    <div class="modal-stat"><span id="mApps">0</span><small>APPS</small></div>
+                    <div class="modal-stat"><span id="mRating">0</span><small>RATING</small></div>
+                </div>
+                <div class="skill-bars" id="skillBarsContainer"></div><button class="modal-close-btn"
+                    onclick="closeModal()">Close Profile</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const players = [
+            { name: 'Abdullah Meer', pos: 'GK', age: 16, jersey: 1, img: 'Abdullah Meer.jpg', goals: 0, assists: 0, apps: 18, rating: 91, skills: [['Reflexes', 92], ['Distribution', 80], ['Positioning', 89], ['Command', 87]], category: 'goalkeeper' },
+            { name: 'Shakir Hussain', pos: 'CB', age: 19, jersey: 2, img: 'shakir.png', goals: 3, assists: 2, apps: 17, rating: 85, skills: [['Pace', 84], ['Tackling', 83], ['Crossing', 80], ['Stamina', 88]], category: 'defender' },
+            { name: 'Muhammad Akmal', pos: 'CB', age: 19, jersey: 5, img: 'akmal.png', goals: 1, assists: 3, apps: 16, rating: 88, skills: [['Heading', 90], ['Tackling', 92], ['Strength', 89], ['Positioning', 88]], category: 'defender' },
+            { name: 'Abbas Fayyaz', pos: 'LB', age: 18, jersey: 4, img: 'Abbas.png', goals: 2, assists: 3, apps: 15, rating: 86, skills: [['Heading', 88], ['Tackling', 90], ['Strength', 87], ['Composure', 84]], category: 'defender' },
+            { name: 'Ansar Bahadur', pos: 'RB', age: 22, jersey: 6, img: 'ansar.jpg', goals: 2, assists: 5, apps: 17, rating: 87, skills: [['Pace', 86], ['Tackling', 85], ['Crossing', 84], ['Vision', 80]], category: 'defender' },
+            { name: 'Hasnain', pos: 'CDM', age: 28, jersey: 8, img: 'hasnin.jpg', goals: 4, assists: 9, apps: 16, rating: 84, skills: [['Passing', 86], ['Stamina', 88], ['Tackling', 82], ['Vision', 84]], category: 'midfielder' },
+            { name: 'Muhammad Ajmal', pos: 'CAM', age: 22, jersey: 6, img: 'Ajmal.jpg', goals: 12, assists: 8, apps: 18, rating: 91, skills: [['Shooting', 88], ['Passing', 90], ['Dribbling', 86], ['Vision', 91]], category: 'midfielder' },
+            { name: 'Sharafat Ali', pos: 'CM', age: 23, jersey: 10, img: 'sharafat.png', goals: 6, assists: 11, apps: 17, rating: 90, skills: [['Passing', 92], ['Dribbling', 88], ['Vision', 93], ['Shooting', 82]], category: 'midfielder' },
+            { name: 'Kifayat Ali', pos: 'LM', age: 16, jersey: 18, img: 'kifayat.jpg', goals: 5, assists: 11, apps: 17, rating: 80, skills: [['Passing', 92], ['Dribbling', 88], ['Vision', 93], ['Shooting', 82]], category: 'midfielder' },
+            { name: 'Raza Ali', pos: 'RM', age: 23, jersey: 11, img: 'raza.jpg', goals: 4, assists: 4, apps: 17, rating: 70, skills: [['Passing', 92], ['Dribbling', 88], ['Vision', 93], ['Shooting', 82]], category: 'midfielder' },
+            { name: 'Yasoob Ali', pos: 'RW', age: 19, jersey: 7, img: 'yasoob.png', goals: 8, assists: 6, apps: 15, rating: 86, skills: [['Pace', 90], ['Dribbling', 87], ['Crossing', 85], ['Shooting', 80]], category: 'forward' },
+            { name: 'Kacho Younus', pos: 'LW', age: 22, jersey: 36, img: 'younus.jpeg', goals: 8, assists: 6, apps: 15, rating: 86, skills: [['Pace', 90], ['Dribbling', 87], ['Crossing', 85], ['Shooting', 80]], category: 'forward' },
+            { name: 'Danish Ali', pos: 'ST', age: 19, jersey: 9, img: 'danish.png', goals: 10, assists: 5, apps: 17, rating: 89, skills: [['Finishing', 91], ['Heading', 85], ['Strength', 82], ['Positioning', 88]], category: 'forward' },
+            { name: 'Shameem Abbas', pos: 'ST', age: 24, jersey: 39, img: 'shameem.jpg', goals: 7, assists: 5, apps: 17, rating: 80, skills: [['Finishing', 88], ['Heading', 85], ['Strength', 82], ['Positioning', 88]], category: 'forward' },
+            { name: 'Nadeem Abbas', pos: 'CF', age: 19, jersey: 11, img: 'nadeem.png', goals: 7, assists: 8, apps: 14, rating: 85, skills: [['Pace', 92], ['Dribbling', 89], ['Crossing', 82], ['Shooting', 78]], category: 'forward' }
+        ];
+        function renderCards() {
+            const container = document.getElementById('playersGrid');
+            container.innerHTML = '';
+            players.forEach((p, idx) => {
+                const card = document.createElement('div');
+                card.className = 'player-card reveal-on-scroll';
+                card.setAttribute('data-pos', p.category);
+                card.setAttribute('onclick', `openPlayerModal(${idx})`);
+                card.innerHTML = `
+                    <div class="player-avatar-new">
+                        <img src="${p.img}" alt="${p.name}" onerror="this.src='https://placehold.co/400x400/046A38/D4AF37?text=${p.name.charAt(0)}'">
+                        <div class="player-jersey-badge">${p.jersey}</div>
+                        <div class="player-pos-floating">${p.pos.split(' ')[0]}</div>
+                    </div>
+                    <div class="player-card-body">
+                        <h4>${p.name}</h4>
+                       
+                        <div class="player-stats-mini">
+                            <div class="mini-stat"><span>${p.goals}</span><small>GOALS</small></div>
+                            <div class="mini-stat"><span>${p.assists}</span><small>ASSISTS</small></div>
+                            <div class="mini-stat"><span>${p.rating}</span><small>RATING</small></div>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+
+            // Initialize scroll animation after cards are rendered
+            initScrollAnimation();
+        }
+
+        // ========== SCROLL ANIMATION FUNCTION ==========
+        function initScrollAnimation() {
+            const revealElements = document.querySelectorAll('.reveal-on-scroll');
+
+            const checkReveal = () => {
+                const windowHeight = window.innerHeight;
+                const revealThreshold = 120;
+
+                revealElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = elementTop < windowHeight - revealThreshold;
+
+                    if (elementVisible) {
+                        element.classList.add('revealed');
+                    }
+                });
+            };
+
+            // Initial check
+            checkReveal();
+
+            // Check on scroll
+            window.addEventListener('scroll', checkReveal);
+        }
+        // =============================================
+
+        function openPlayerModal(idx) {
+            const p = players[idx];
+            document.getElementById('modalImg').src = p.img;
+            document.getElementById('modalJersey').textContent = p.jersey;
+            document.getElementById('modalName').textContent = p.name;
+            document.getElementById('modalPos').textContent = p.pos;
+            document.getElementById('mGoals').textContent = p.goals;
+            document.getElementById('mAssists').textContent = p.assists;
+            document.getElementById('mApps').textContent = p.apps;
+            document.getElementById('mRating').textContent = p.rating;
+            const container = document.getElementById('skillBarsContainer');
+            container.innerHTML = '';
+            p.skills.forEach(([label, val]) => {
+                container.innerHTML += `<div class="skill-bar-row"><div class="skill-bar-label">${label}</div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:0" data-val="${val}"></div></div><div class="skill-bar-val">${val}</div></div>`;
+            });
+            document.getElementById('playerModal').classList.add('open');
+            setTimeout(() => {
+                document.querySelectorAll('.skill-bar-fill').forEach(bar => {
+                    bar.style.width = bar.dataset.val + '%';
+                });
+            }, 100);
+        }
+
+        function closeModal() {
+            document.getElementById('playerModal').classList.remove('open');
+        }
+
+        document.getElementById('playerModal').addEventListener('click', (e) => {
+            if (e.target === document.getElementById('playerModal')) closeModal();
+        });
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.dataset.filter;
+                document.querySelectorAll('.player-card').forEach(card => {
+                    if (filter === 'all' || card.dataset.pos === filter) card.classList.remove('hidden');
+                    else card.classList.add('hidden');
+                });
+            });
+        });
+
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('premiumHeader');
+            if (window.scrollY > 50) header.classList.add('scrolled');
+            else header.classList.remove('scrolled');
+        });
+
+        const hamburger = document.getElementById('hamburgerPremium');
+        const navMenu = document.getElementById('navLinksPremium');
+        hamburger.addEventListener('click', () => {
+            if (navMenu.style.display === 'flex') navMenu.style.display = 'none';
+            else {
+                navMenu.style.display = 'flex';
+                navMenu.style.flexDirection = 'column';
+                navMenu.style.position = 'absolute';
+                navMenu.style.top = '80px';
+                navMenu.style.left = '0';
+                navMenu.style.width = '100%';
+                navMenu.style.background = 'white';
+                navMenu.style.padding = '30px';
+                navMenu.style.gap = '20px';
+                navMenu.style.zIndex = '999';
+            }
+        });
+
+        const darkToggle = document.getElementById('darkModeToggle');
+        darkToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const icon = darkToggle.querySelector('i');
+            if (document.body.classList.contains('dark-mode')) icon.classList.replace('fa-moon', 'fa-sun');
+            else icon.classList.replace('fa-sun', 'fa-moon');
+            localStorage.setItem('darkMode', document.body.classList.contains('dark-mode') ? 'on' : 'off');
+        });
+
+        // Default dark mode ON
+        document.body.classList.add('dark-mode');
+        const darkIcon = document.querySelector('#darkModeToggle i');
+        if (darkIcon) darkIcon.classList.replace('fa-moon', 'fa-sun');
+        localStorage.setItem('darkMode', 'on');
+
+        // Render cards on load
+        renderCards();
+    </script>
+</body>
+
+</html>
